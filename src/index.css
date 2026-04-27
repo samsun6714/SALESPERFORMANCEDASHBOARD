@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #4ade80;
+  --color-brand-bg: #063d1e;
+  --color-brand-card: #0a4d27;
+  --color-brand-sidebar: #042d16;
+  --color-brand-metric: #0d5a2e;
+  
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-emerald-50 font-sans;
+  }
+}
